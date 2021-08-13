@@ -2,6 +2,7 @@ v0.0.23
 
 - downsample PLY file previews (#109)
 - hide workflow sections when complete (#178)
+- workflow contributors list on usage page (#106)
 - ability to add/remove MIAPPE <-> dataset links (#41)
 - fix inconsistent spacing in agent user auth menu (#189)
 
@@ -9,7 +10,6 @@ v0.0.24
 - data transfers channel for real-time UI updates (#188)
 - transfer to CyVerse from task page as background task, accept request then update via channels/websockets
 - store file previews on AWS S3 to preserve `portnoy` disk space
-- workflow contributors list on usage page
 
 v0.0.25
 
@@ -19,9 +19,9 @@ v0.0.25
 - editable workflow configuration (#70)
 - editable agent configuration (#180)
 - configurable read/write permissions for dataset sharing (#47)
-- persist recent task configurations to Redis to allow restarts even after logout/log back in (then re-enable restart function)
 
 v0.0.26
 
 - experimental image annotations (#100)
-...
+- persist recent task configurations to Redis to allow restarts even after logout/log back in (then re-enable restart function)
+- ...
