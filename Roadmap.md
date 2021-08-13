@@ -23,5 +23,5 @@ v0.0.25
 v0.0.26
 
 - experimental image annotations (#100)
-- persist recent task configurations to Redis to allow restarts even after logout/log back in (then re-enable restart function)
+- persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart)
 - ...
