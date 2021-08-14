@@ -1,6 +1,6 @@
 v0.0.23
 
-- ~~workflow contributors list on usage page (#106)~~
+- ~~workflow contributors list on usage page (#106)~~ [88969af](https://github.com/Computational-Plant-Science/plantit/commit/88969af5ea6b1a86e42af73ee25e04c2494658e5)
 - ability to add/remove MIAPPE <-> dataset links (#41)
 - fix inconsistent spacing in agent user auth menu (#189)
 
