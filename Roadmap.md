@@ -1,6 +1,5 @@
 v0.0.23
 
-- hide workflow sections when complete (#178)
 - workflow contributors list on usage page (#106)
 - ability to add/remove MIAPPE <-> dataset links (#41)
 - fix inconsistent spacing in agent user auth menu (#189)
