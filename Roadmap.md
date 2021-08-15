@@ -5,7 +5,7 @@ v0.0.23
 - ~~fix inconsistent spacing in agent user auth menu [#189)](https://github.com/Computational-Plant-Science/plantit/issues/189)~~ [a35c891](https://github.com/Computational-Plant-Science/plantit/commit/a35c891537332a41d248c38c417e76ff90233aab)
 
 v0.0.24
-- de-duplicate user selection modals [#193)](https://github.com/Computational-Plant-Science/plantit/issues/193)
+- de-duplicate user selection modals [#193](https://github.com/Computational-Plant-Science/plantit/issues/193)
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
 - data transfers channel for real-time UI updates [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
 - transfer to CyVerse from task page as background task, accept request then update via channels/websockets
