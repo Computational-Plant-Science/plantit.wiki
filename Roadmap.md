@@ -1,10 +1,11 @@
 v0.0.23
 
 - ~~workflow contributors list on usage page (#106)~~ [88969af](https://github.com/Computational-Plant-Science/plantit/commit/88969af5ea6b1a86e42af73ee25e04c2494658e5)
-- ~~ability to add/remove MIAPPE <-> dataset links (#41)~~ [35323d9](https://github.com/Computational-Plant-Science/plantit/issues/41)
-- fix inconsistent spacing in agent user auth menu (#189)
+- ~~ability to add/remove MIAPPE <-> dataset links (#41)~~ [35323d9](https://github.com/Computational-Plant-Science/plantit/commit/35323d9eeec6315526f068fdc521618c1fb49a36)
+- ~~fix inconsistent spacing in agent user auth menu (#189)~~ [a35c891](https://github.com/Computational-Plant-Science/plantit/commit/a35c891537332a41d248c38c417e76ff90233aab)
 
 v0.0.24
+- de-duplicate user selection modals (#193)
 - downsample PLY file previews (#109)
 - data transfers channel for real-time UI updates (#188)
 - transfer to CyVerse from task page as background task, accept request then update via channels/websockets
