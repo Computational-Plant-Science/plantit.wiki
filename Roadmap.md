@@ -5,6 +5,7 @@
 - ~~fix inconsistent spacing in agent user auth menu [#189)](https://github.com/Computational-Plant-Science/plantit/issues/189)~~ [a35c891](https://github.com/Computational-Plant-Science/plantit/commit/a35c891537332a41d248c38c417e76ff90233aab)
 
 v0.0.24
+- only show MIAPPE project/study binding for personal directories [#195](https://github.com/Computational-Plant-Science/plantit/issues/195)
 - de-duplicate user selection modals [#193](https://github.com/Computational-Plant-Science/plantit/issues/193)
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
 - data transfers channel for real-time UI updates [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
@@ -13,6 +14,7 @@ v0.0.24
 
 v0.0.25
 
+- searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
 - pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
 - pinned workflows [#128](https://github.com/Computational-Plant-Science/plantit/issues/128)
 - private workflow sharing [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)
