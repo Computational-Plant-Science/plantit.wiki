@@ -8,9 +8,8 @@ v0.0.24
 - only show MIAPPE project/study binding for personal directories [#195](https://github.com/Computational-Plant-Science/plantit/issues/195)
 - de-duplicate user selection modals [#193](https://github.com/Computational-Plant-Science/plantit/issues/193)
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
-- data transfers channel for real-time UI updates [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
-- transfer to CyVerse from task page as background task, accept request then update via channels/websockets
-- store file previews on AWS S3 to preserve `portnoy` disk space
+- detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
+- store file previews in S3 to preserve `portnoy`'s disk space
 
 v0.0.25
 
