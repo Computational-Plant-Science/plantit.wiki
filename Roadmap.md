@@ -5,7 +5,7 @@
 - ~~fix inconsistent spacing in agent user auth menu [#189)](https://github.com/Computational-Plant-Science/plantit/issues/189)~~ [a35c891](https://github.com/Computational-Plant-Science/plantit/commit/a35c891537332a41d248c38c417e76ff90233aab)
 
 v0.0.26
-- only show MIAPPE project/study binding for personal directories [#195](https://github.com/Computational-Plant-Science/plantit/issues/195)
+- ~~only show MIAPPE project/study binding for personal directories [#195](https://github.com/Computational-Plant-Science/plantit/issues/195)~~
 - de-duplicate user selection modals [#193](https://github.com/Computational-Plant-Science/plantit/issues/193)
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
 - detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
