@@ -26,4 +26,9 @@ v0.0.28
 - experimental image annotations [#100](https://github.com/Computational-Plant-Science/plantit/issues/100)
 - DUO-protected agents? (unclear if this is feasible yet)
 - persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart)
-- ...
+- estimate walltime and restart if computation failed
+…
+
+v0.0.29
+- doi support for computed data sets and original data
+…
