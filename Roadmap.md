@@ -9,7 +9,7 @@ v0.0.26
 - ~~de-duplicate user selection modals [#193](https://github.com/Computational-Plant-Science/plantit/issues/193)~~
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
 - detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
-- store file previews in S3 to preserve `portnoy`'s disk space
+- store file previews in the CyVerse Data Store to preserve `portnoy`'s disk space
 
 v0.0.27
 
