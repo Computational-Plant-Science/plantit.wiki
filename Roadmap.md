@@ -11,6 +11,7 @@ v0.0.29
 - editable workflow configuration [#70](https://github.com/Computational-Plant-Science/plantit/issues/70)
 - editable agent configuration [#180](https://github.com/Computational-Plant-Science/plantit/issues/180)
 - configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
+- task length in recent task history visualization [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
 
 v0.0.30
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
