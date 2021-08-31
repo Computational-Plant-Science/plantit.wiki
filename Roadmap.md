@@ -1,11 +1,11 @@
 v0.0.28
 
 - ~~store file previews in the CyVerse Data Store to preserve `portnoy`'s disk space [#196](https://github.com/Computational-Plant-Science/plantit/issues/196)~~
-- detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
 - ~~paged data tree [#206](https://github.com/Computational-Plant-Science/plantit/issues/206)~~
 - ~~agent healthcheck history [#207](https://github.com/Computational-Plant-Science/plantit/issues/207)~~
 
 v0.0.29
+- detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
 - searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
 - pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
 - pinned workflows [#128](https://github.com/Computational-Plant-Science/plantit/issues/128)
