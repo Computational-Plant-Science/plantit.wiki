@@ -7,6 +7,7 @@ v0.0.28
 v0.0.29
 - ~~task view status timeline [#211](https://github.com/Computational-Plant-Science/plantit/issues/211)~~
 - check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)
+- Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
 - detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
 - searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
 - pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
