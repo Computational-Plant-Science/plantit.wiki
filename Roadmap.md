@@ -5,6 +5,7 @@ v0.0.28
 - ~~agent healthcheck history [#207](https://github.com/Computational-Plant-Science/plantit/issues/207)~~
 
 v0.0.29
+- ~~workflow contributors section on stats page [#106](https://github.com/Computational-Plant-Science/plantit/issues/106)~~
 - ~~address task result download issue: we now require CyVerse tranfers, so no need to support downloads) [#210](https://github.com/Computational-Plant-Science/plantit/issues/210)~~
 - ~~task view status timeline [#211](https://github.com/Computational-Plant-Science/plantit/issues/211)~~
 - move status/alerts to bottom of window [#214](https://github.com/Computational-Plant-Science/plantit/issues/)
