@@ -13,6 +13,9 @@ v0.0.29
 - move status/alerts to bottom of window [#214](https://github.com/Computational-Plant-Science/plantit/issues/)
 - check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)
 - Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
+- persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart) [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
+
+v0.0.30
 - searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
 - pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
 - pinned workflows [#128](https://github.com/Computational-Plant-Science/plantit/issues/128)
@@ -25,7 +28,6 @@ v0.0.30
 - detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
 - experimental image annotations [#100](https://github.com/Computational-Plant-Science/plantit/issues/100)
-- persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart) [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
 - estimate walltime and restart if computation timed out [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - DUO-protected agents? (unclear if this is feasible yet)
 - DOI support for computed data sets and original data
