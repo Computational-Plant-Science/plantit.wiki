@@ -5,6 +5,7 @@ v0.0.28
 - ~~agent healthcheck history [#207](https://github.com/Computational-Plant-Science/plantit/issues/207)~~
 
 v0.0.29
+- ~~address task result download issue: we now require CyVerse tranfers, so no need to support downloads) [#210](https://github.com/Computational-Plant-Science/plantit/issues/210)~~
 - ~~task view status timeline [#211](https://github.com/Computational-Plant-Science/plantit/issues/211)~~
 - move status/alerts to bottom of window [#214](https://github.com/Computational-Plant-Science/plantit/issues/)
 - check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)
