@@ -9,6 +9,7 @@ v0.0.29
 - ~~address task result download issue: we now require CyVerse tranfers, so no need to support downloads) [#210](https://github.com/Computational-Plant-Science/plantit/issues/210)~~
 - ~~task view status timeline [#211](https://github.com/Computational-Plant-Science/plantit/issues/211)~~
 - open data tree to output folder on task completion [#216](https://github.com/Computational-Plant-Science/plantit/issues/216)
+- data tree close on user selection bugfix [#217](https://github.com/Computational-Plant-Science/plantit/issues/217)
 - ~~single websocket & backend consumer per user [#215](https://github.com/Computational-Plant-Science/plantit/issues/215)~~
 - ~~move status/alerts to bottom of window [#214](https://github.com/Computational-Plant-Science/plantit/issues/)~~
 - ~~check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)~~
