@@ -11,7 +11,7 @@ v0.0.29
 - open data tree to output folder on task completion [#216](https://github.com/Computational-Plant-Science/plantit/issues/216)
 - ~~single websocket & backend consumer per user [#215](https://github.com/Computational-Plant-Science/plantit/issues/215)~~
 - ~~move status/alerts to bottom of window [#214](https://github.com/Computational-Plant-Science/plantit/issues/)~~
-- check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)
+- ~~check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)~~
 - Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
 - persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart) [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
 
