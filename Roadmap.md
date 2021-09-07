@@ -14,9 +14,10 @@ v0.0.29
 - ~~move status/alerts to bottom of window [#214](https://github.com/Computational-Plant-Science/plantit/issues/)~~
 - ~~check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)~~
 - Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
-- persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart) [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
+- debug Celery task submission issues [#203](https://github.com/Computational-Plant-Science/plantit/issues/203)
 
 v0.0.30
+- persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart) [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
 - searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
 - pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
 - pinned workflows [#128](https://github.com/Computational-Plant-Science/plantit/issues/128)
