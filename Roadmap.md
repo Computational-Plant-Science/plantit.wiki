@@ -13,7 +13,7 @@ v0.0.29
 - ~~single websocket & backend consumer per user [#215](https://github.com/Computational-Plant-Science/plantit/issues/215)~~
 - ~~move status/alerts to bottom of window [#214](https://github.com/Computational-Plant-Science/plantit/issues/)~~
 - ~~check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)~~
-- debug Celery task submission issues [#203](https://github.com/Computational-Plant-Science/plantit/issues/203)
+- ~~debug Celery task submission issues [#203](https://github.com/Computational-Plant-Science/plantit/issues/203)~~
 
 v0.0.30
 - Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
