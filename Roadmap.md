@@ -16,6 +16,8 @@ v0.0.29
 - ~~debug Celery task submission issues [#203](https://github.com/Computational-Plant-Science/plantit/issues/203)~~
 
 v0.0.30
+- ~~async workflows/stats refresh when possible [#218](https://github.com/Computational-Plant-Science/plantit/issues/218)~~
+- ~~fix public workflow loading on stats page [#227](https://github.com/Computational-Plant-Science/plantit/issues/227)~~
 - Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
 - persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart) [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
 - searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
