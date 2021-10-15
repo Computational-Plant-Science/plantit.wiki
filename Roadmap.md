@@ -18,8 +18,10 @@ v0.0.29
 v0.0.30
 - ~~async workflows/stats refresh when possible [#218](https://github.com/Computational-Plant-Science/plantit/issues/218)~~
 - ~~fix public workflow loading on stats page [#227](https://github.com/Computational-Plant-Science/plantit/issues/227)~~
-- Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
-- persist recent task configs to Redis to allow restarts even after logout/log back in (then re-enable restart) [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
+- branch support [#228](https://github.com/Computational-Plant-Science/plantit/issues/228)
+- persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
+
+v0.0.31
 - searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
 - pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
 - pinned workflows [#128](https://github.com/Computational-Plant-Science/plantit/issues/128)
@@ -28,10 +30,11 @@ v0.0.30
 - editable agent configuration [#180](https://github.com/Computational-Plant-Science/plantit/issues/180)
 - configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
 
-v0.0.30
+v0.0.32
 - detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
 - experimental image annotations [#100](https://github.com/Computational-Plant-Science/plantit/issues/100)
 - estimate walltime and restart if computation timed out [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - DUO-protected agents? (unclear if this is feasible yet)
 - DOI support for computed data sets and original data
+- Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
