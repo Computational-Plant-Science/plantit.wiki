@@ -31,10 +31,10 @@ v0.0.31
 - configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
 
 v0.0.32
-- detailed real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
+- real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
 - downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
 - experimental image annotations [#100](https://github.com/Computational-Plant-Science/plantit/issues/100)
-- estimate walltime and restart if computation timed out [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
+- estimate walltime and restart on timeout [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - DUO-protected agents? (unclear if this is feasible yet)
 - DOI support for computed data sets and original data
 - Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
