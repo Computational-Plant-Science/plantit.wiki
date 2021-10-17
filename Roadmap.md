@@ -18,7 +18,7 @@ v0.0.29
 v0.0.30
 - ~~async workflows/stats refresh when possible [#218](https://github.com/Computational-Plant-Science/plantit/issues/218)~~
 - ~~fix public workflow loading on stats page [#227](https://github.com/Computational-Plant-Science/plantit/issues/227)~~
-- branch support [#228](https://github.com/Computational-Plant-Science/plantit/issues/228)
+- ~~branch support [#228](https://github.com/Computational-Plant-Science/plantit/issues/228)~~
 - persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
 
 v0.0.31
