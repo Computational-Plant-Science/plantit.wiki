@@ -15,13 +15,13 @@ v0.0.29
 - ~~check log files for secrets [#213](https://github.com/Computational-Plant-Science/plantit/issues/213)~~
 - ~~debug Celery task submission issues [#203](https://github.com/Computational-Plant-Science/plantit/issues/203)~~
 
-v0.0.30
+~~v0.0.30~~
 - ~~async workflows/stats refresh when possible [#218](https://github.com/Computational-Plant-Science/plantit/issues/218)~~
 - ~~fix public workflow loading on stats page [#227](https://github.com/Computational-Plant-Science/plantit/issues/227)~~
 - ~~branch support [#228](https://github.com/Computational-Plant-Science/plantit/issues/228)~~
-- persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
 
 v0.0.31
+- persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
 - searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
 - pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
 - pinned workflows [#128](https://github.com/Computational-Plant-Science/plantit/issues/128)
