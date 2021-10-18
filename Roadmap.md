@@ -1,10 +1,9 @@
-v0.0.28
-
+~~v0.0.28~~
 - ~~store file previews in the CyVerse Data Store to preserve `portnoy`'s disk space [#196](https://github.com/Computational-Plant-Science/plantit/issues/196)~~
 - ~~paged data tree [#206](https://github.com/Computational-Plant-Science/plantit/issues/206)~~
 - ~~agent healthcheck history [#207](https://github.com/Computational-Plant-Science/plantit/issues/207)~~
 
-v0.0.29
+~~v0.0.29~~
 - ~~workflow contributors section on stats page [#106](https://github.com/Computational-Plant-Science/plantit/issues/106)~~
 - ~~address task result download issue: we now require CyVerse tranfers, so no need to support downloads) [#210](https://github.com/Computational-Plant-Science/plantit/issues/210)~~
 - ~~task view status timeline [#211](https://github.com/Computational-Plant-Science/plantit/issues/211)~~
