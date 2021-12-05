@@ -17,10 +17,14 @@
 ~~v0.0.30~~
 - ~~async workflows/stats refresh when possible [#218](https://github.com/Computational-Plant-Science/plantit/issues/218)~~
 - ~~fix public workflow loading on stats page [#227](https://github.com/Computational-Plant-Science/plantit/issues/227)~~
-- ~~branch support [#228](https://github.com/Computational-Plant-Science/plantit/issues/228)~~
 
 v0.0.31
-- organization-owned workflows [#229](https://github.com/Computational-Plant-Science/plantit/issues/229)
+- ~~branch support bugfix [#228](https://github.com/Computational-Plant-Science/plantit/issues/228)~~
+- ~~organization-owned workflows [#229](https://github.com/Computational-Plant-Science/plantit/issues/229)~~
+- ~~no longer require manual workflow binding (addresses [#230](https://github.com/Computational-Plant-Science/plantit/issues/230))~~
+- ~~various UI improvements~~
+
+v0.0.32
 - persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
 - searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
 - pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
