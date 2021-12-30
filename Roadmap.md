@@ -30,13 +30,13 @@ v0.0.32
 - ~~Workflow scraping bugfix [#230](https://github.com/Computational-Plant-Science/plantit/issues/230)~~
 - ~~persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)~~
 - workflow usage visualization [#247](https://github.com/Computational-Plant-Science/plantit/issues/247)
-- estimate walltime and restart on timeout [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - private workflow sharing [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)
 - workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
 - webhook-triggered workflows (with CyVerse Data Watch)
 
 v0.0.33+
 - configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
+- smart walltime estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
 - PLY file previews (with downsampling) [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
 - image annotations [#100](https://github.com/Computational-Plant-Science/plantit/issues/100)
