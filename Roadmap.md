@@ -25,20 +25,20 @@ v0.0.31
 - ~~various UI improvements~~
 
 v0.0.32
+- ~~Paramiko SFTP issues [#239](https://github.com/Computational-Plant-Science/plantit/issues/239)~~
+- ~~Fix workflow count on stats page [#237](https://github.com/Computational-Plant-Science/plantit/issues/237)~~
 - persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
-- searchable datasets [#194](https://github.com/Computational-Plant-Science/plantit/issues/194)
-- pinned datasets [#127](https://github.com/Computational-Plant-Science/plantit/issues/127)
-- pinned workflows [#128](https://github.com/Computational-Plant-Science/plantit/issues/128)
-- private workflow sharing [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)
-- editable workflow configuration [#70](https://github.com/Computational-Plant-Science/plantit/issues/70)
-- editable agent configuration [#180](https://github.com/Computational-Plant-Science/plantit/issues/180)
-- configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
-
-v0.0.32
-- real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
-- downsample PLY file previews [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
-- experimental image annotations [#100](https://github.com/Computational-Plant-Science/plantit/issues/100)
 - estimate walltime and restart on timeout [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
+- private workflow sharing [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)
+- workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
+- webhook-triggered workflows (with CyVerse Data Watch)
+
+v0.0.33+
+- configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
+- real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
+- PLY file previews (with downsampling) [#109](https://github.com/Computational-Plant-Science/plantit/issues/109)
+- image annotations [#100](https://github.com/Computational-Plant-Science/plantit/issues/100)
+- editable workflow configuration [#70](https://github.com/Computational-Plant-Science/plantit/issues/70)
 - DUO-protected agents? (unclear if this is feasible yet)
 - DOI support for computed data sets and original data
 - Gantt-like task recent history display [#199](https://github.com/Computational-Plant-Science/plantit/issues/199)
