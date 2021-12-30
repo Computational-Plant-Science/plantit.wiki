@@ -28,6 +28,7 @@ v0.0.32
 - ~~Paramiko SFTP issues [#239](https://github.com/Computational-Plant-Science/plantit/issues/239)~~
 - ~~Fix workflow count on stats page [#237](https://github.com/Computational-Plant-Science/plantit/issues/237)~~
 - persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)
+- workflow usage visualization [#247](https://github.com/Computational-Plant-Science/plantit/issues/247)
 - estimate walltime and restart on timeout [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - private workflow sharing [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)
 - workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
