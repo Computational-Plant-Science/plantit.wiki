@@ -29,7 +29,7 @@ v0.0.32
 - ~~Fix workflow count on stats page [#237](https://github.com/Computational-Plant-Science/plantit/issues/237)~~
 - ~~Workflow scraping bugfix [#230](https://github.com/Computational-Plant-Science/plantit/issues/230)~~
 - ~~persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)~~
-- private workflow sharing [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)
+- project-associated workflows [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)
 - workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
 - webhook-triggered workflows (with CyVerse Data Watch)
 
