@@ -31,9 +31,9 @@ v0.0.32
 - ~~persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)~~
 - ~~project-associated workflows [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)~~
 - workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
-- webhook-triggered workflows (with CyVerse Data Watch)
 
 v0.0.33+
+- webhook-triggered workflows (with CyVerse Data Watch)
 - configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
 - smart walltime estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - workflow usage visualization [#247](https://github.com/Computational-Plant-Science/plantit/issues/247)
