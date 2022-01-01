@@ -30,6 +30,7 @@ v0.0.32
 - ~~Workflow scraping bugfix [#230](https://github.com/Computational-Plant-Science/plantit/issues/230)~~
 - ~~persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)~~
 - ~~project-associated workflows [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)~~
+- better welcome section on home view [#248](https://github.com/Computational-Plant-Science/plantit/issues/248)
 - workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
 - clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
 
