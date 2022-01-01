@@ -31,6 +31,7 @@ v0.0.32
 - ~~persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)~~
 - ~~project-associated workflows [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)~~
 - workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
+- clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
 
 v0.0.33+
 - webhook-triggered workflows (with CyVerse Data Watch)
