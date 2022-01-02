@@ -31,7 +31,7 @@ v0.0.32
 - ~~persistent task configs [#104](https://github.com/Computational-Plant-Science/plantit/issues/104)~~
 - ~~project-associated workflows [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)~~
 - ~~better welcome section on home view [#248](https://github.com/Computational-Plant-Science/plantit/issues/248)~~
-- workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
+- ~~workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)~~
 - nested scheduler jobs [#240](https://github.com/Computational-Plant-Science/plantit/issues/240)
 
 v0.0.33+
