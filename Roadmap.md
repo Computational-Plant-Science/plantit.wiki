@@ -32,10 +32,10 @@ v0.0.32
 - ~~project-associated workflows [#144](https://github.com/Computational-Plant-Science/plantit/issues/144)~~
 - ~~better welcome section on home view [#248](https://github.com/Computational-Plant-Science/plantit/issues/248)~~
 - workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)
-- clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
 
 v0.0.33+
 - webhook-triggered workflows (with CyVerse Data Watch)
+- clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
 - configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
 - smart walltime estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - workflow usage visualization [#247](https://github.com/Computational-Plant-Science/plantit/issues/247)
