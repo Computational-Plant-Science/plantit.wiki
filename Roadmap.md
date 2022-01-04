@@ -35,7 +35,7 @@ v0.0.32
 - ~~nested scheduler jobs [#240](https://github.com/Computational-Plant-Science/plantit/issues/240)~~
 
 v0.0.33+
-- workflow usage visualization [#247](https://github.com/Computational-Plant-Science/plantit/issues/247)
+- ~~workflow usage visualization [#247](https://github.com/Computational-Plant-Science/plantit/issues/247)~~
 - smart walltime estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - webhook-triggered workflows (with CyVerse Data Watch)
 - clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
