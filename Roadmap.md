@@ -36,6 +36,7 @@ v0.0.32
 
 v0.0.33
 - ~~workflow usage visualization [#247](https://github.com/Computational-Plant-Science/plantit/issues/247)~~
+- ~~fault-tolerant backend Terrain calls [#251](https://github.com/Computational-Plant-Science/plantit/issues/251)~~
 - Terrain Tickets & iRODS transfers [225](https://github.com/Computational-Plant-Science/plantit/issues/225)
 
 v0.0.34+
