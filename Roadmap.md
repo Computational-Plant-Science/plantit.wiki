@@ -39,10 +39,10 @@ v0.0.33
 - ~~fault-tolerant backend Terrain calls [#251](https://github.com/Computational-Plant-Science/plantit/issues/251)~~
 - ~~DB query caching [#249](https://github.com/Computational-Plant-Science/plantit/issues/249)~~
 - smart walltime estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
-- Terrain Tickets & iRODS transfers [225](https://github.com/Computational-Plant-Science/plantit/issues/225)
 
 v0.0.34+
-- webhook-triggered workflows (with CyVerse Data Watch)
+- Terrain Tickets & iRODS transfers [225](https://github.com/Computational-Plant-Science/plantit/issues/225)
+- webhook-triggered workflows (with CyVerse Data Watch) [#252](https://github.com/Computational-Plant-Science/plantit/issues/252)
 - clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
 - configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
 - real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
