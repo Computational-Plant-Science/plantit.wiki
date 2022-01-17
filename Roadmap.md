@@ -39,7 +39,7 @@ v0.0.33
 - ~~fault-tolerant backend Terrain calls [#251](https://github.com/Computational-Plant-Science/plantit/issues/251)~~
 - ~~DB query caching [#249](https://github.com/Computational-Plant-Science/plantit/issues/249)~~
 - ~~detect CyVerse maintenance windows [#219](https://github.com/Computational-Plant-Science/plantit/issues/219)~~
-- separate section for example workflows [#253](https://github.com/Computational-Plant-Science/plantit/issues/253)
+- ~~separate section for example workflows [#253](https://github.com/Computational-Plant-Science/plantit/issues/253)~~
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - ~~uptime status [#204](https://github.com/Computational-Plant-Science/plantit/issues/204)~~
