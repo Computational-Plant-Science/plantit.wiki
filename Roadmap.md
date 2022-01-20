@@ -47,7 +47,7 @@ v0.0.34
 - public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - container orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)
 
-v0.0.34+
+v0.0.35+
 - Terrain Tickets & iRODS transfers [225](https://github.com/Computational-Plant-Science/plantit/issues/225)
 - webhook-triggered workflows (with CyVerse Data Watch) [#252](https://github.com/Computational-Plant-Science/plantit/issues/252)
 - clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
