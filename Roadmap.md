@@ -24,7 +24,7 @@
 - ~~no longer require manual workflow binding (addresses [#230](https://github.com/Computational-Plant-Science/plantit/issues/230))~~
 - ~~various UI improvements~~
 
-v0.0.32
+~~v0.0.32~~
 - ~~Paramiko SFTP issues [#239](https://github.com/Computational-Plant-Science/plantit/issues/239)~~
 - ~~Fix workflow count on stats page [#237](https://github.com/Computational-Plant-Science/plantit/issues/237)~~
 - ~~Workflow scraping bugfix [#230](https://github.com/Computational-Plant-Science/plantit/issues/230)~~
@@ -34,7 +34,7 @@ v0.0.32
 - ~~workflow scheduling [#99](https://github.com/Computational-Plant-Science/plantit/issues/99)~~
 - ~~nested scheduler jobs [#240](https://github.com/Computational-Plant-Science/plantit/issues/240)~~
 
-v0.0.33
+~~v0.0.33~~
 - ~~workflow usage visualization [#247](https://github.com/Computational-Plant-Science/plantit/issues/247)~~
 - ~~fault-tolerant backend Terrain calls [#251](https://github.com/Computational-Plant-Science/plantit/issues/251)~~
 - ~~DB query caching [#249](https://github.com/Computational-Plant-Science/plantit/issues/249)~~
@@ -42,6 +42,9 @@ v0.0.33
 - ~~separate section for example workflows [#253](https://github.com/Computational-Plant-Science/plantit/issues/253)~~
 - ~~uptime status [#204](https://github.com/Computational-Plant-Science/plantit/issues/204)~~
 
+v0.0.34
+- walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
+- public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - container orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)
 
 v0.0.34+
