@@ -41,6 +41,7 @@
 - ~~detect CyVerse maintenance windows [#219](https://github.com/Computational-Plant-Science/plantit/issues/219)~~
 - ~~separate section for example workflows [#253](https://github.com/Computational-Plant-Science/plantit/issues/253)~~
 - ~~uptime status [#204](https://github.com/Computational-Plant-Science/plantit/issues/204)~~
+- ~~Workflow config file parsing bugfix [#259](https://github.com/Computational-Plant-Science/plantit/issues/259)~~
 
 v0.0.34
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
