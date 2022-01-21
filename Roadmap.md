@@ -44,6 +44,7 @@
 - ~~Workflow config file parsing bugfix [#259](https://github.com/Computational-Plant-Science/plantit/issues/259)~~
 
 v0.0.34
+- workflow versioning [#110](https://github.com/Computational-Plant-Science/plantit/issues/110)
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - container orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)
