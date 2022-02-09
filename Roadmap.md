@@ -44,12 +44,22 @@
 - ~~Workflow config file parsing bugfix [#259](https://github.com/Computational-Plant-Science/plantit/issues/259)~~
 
 v0.0.34
+
+- ~~workflow usage plot fixes [#276](https://github.com/Computational-Plant-Science/plantit/issues/276)~~
+- ~~handle missing/deleted workflows [#274](https://github.com/Computational-Plant-Science/plantit/issues/274)~~
+- ~~allow workflows to specify a shell to wrap singularity entry point [#273](https://github.com/Computational-Plant-Science/plantit/issues/273)~~
+- ~~disable start button on task submission [#270](https://github.com/Computational-Plant-Science/plantit/issues/270)~~
+- ~~better task success/failure criteria [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)~~
+- verify workflow input path is of specified kind [#271](https://github.com/Computational-Plant-Science/plantit/issues/271)
+- don't require GitHub accounts for all users [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)
+
+v0.0.35
 - workflow versioning [#110](https://github.com/Computational-Plant-Science/plantit/issues/110)
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - container orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)
 
-v0.0.35+
+v0.0.36+
 - Terrain Tickets & iRODS transfers [225](https://github.com/Computational-Plant-Science/plantit/issues/225)
 - webhook-triggered workflows (with CyVerse Data Watch) [#252](https://github.com/Computational-Plant-Science/plantit/issues/252)
 - clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
