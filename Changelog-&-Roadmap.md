@@ -54,13 +54,13 @@ v0.0.34
 - ~~verify workflow input path is of kind specified in `plantit.yaml` [#271](https://github.com/Computational-Plant-Science/plantit/issues/271)~~
 - don't require GitHub accounts for all users [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)
 
-v0.0.35
-- workflow versioning [#110](https://github.com/Computational-Plant-Science/plantit/issues/110)
+v1.0.0
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - container orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)
 
-v0.0.36+
+v1.1.0+
+- workflow versioning [#110](https://github.com/Computational-Plant-Science/plantit/issues/110)
 - Terrain Tickets & iRODS transfers [225](https://github.com/Computational-Plant-Science/plantit/issues/225)
 - webhook-triggered workflows (with CyVerse Data Watch) [#252](https://github.com/Computational-Plant-Science/plantit/issues/252)
 - clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
