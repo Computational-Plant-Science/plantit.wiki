@@ -54,7 +54,7 @@ v0.0.34
 - ~~verify workflow input path is of kind specified in `plantit.yaml` [#271](https://github.com/Computational-Plant-Science/plantit/issues/271)~~
 - don't require GitHub accounts for all users [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)
 
-v1.0.0
+**v1.0.0**
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - container orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)
