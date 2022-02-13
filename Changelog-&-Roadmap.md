@@ -49,8 +49,9 @@ v0.0.34
 - ~~handle missing/deleted workflows [#274](https://github.com/Computational-Plant-Science/plantit/issues/274)~~
 - ~~allow workflows to specify a shell to wrap singularity entry point [#273](https://github.com/Computational-Plant-Science/plantit/issues/273)~~
 - ~~disable start button on task submission [#270](https://github.com/Computational-Plant-Science/plantit/issues/270)~~
-- ~~better task success/failure criteria [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)~~
-- verify workflow input path is of specified kind [#271](https://github.com/Computational-Plant-Science/plantit/issues/271)
+- ~~more detailed task success/failure criteria (conditional on result files) [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)~~
+- ~~timeseries in home view no longer depend on having loaded user profile info [#265](https://github.com/Computational-Plant-Science/plantit/issues/265)~~
+- ~~verify workflow input path is of kind specified in `plantit.yaml` [#271](https://github.com/Computational-Plant-Science/plantit/issues/271)~~
 - don't require GitHub accounts for all users [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)
 
 v0.0.35
