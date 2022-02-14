@@ -52,7 +52,7 @@ v0.0.34
 - ~~more detailed task success/failure criteria (conditional on result files) [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)~~
 - ~~timeseries in home view no longer depend on having loaded user profile info [#265](https://github.com/Computational-Plant-Science/plantit/issues/265)~~
 - ~~verify workflow input path is of kind specified in `plantit.yaml` [#271](https://github.com/Computational-Plant-Science/plantit/issues/271)~~
-- don't require GitHub accounts for all users [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)
+- ~~don't require GitHub accounts for all users [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)~~
 
 **v1.0.0**
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
