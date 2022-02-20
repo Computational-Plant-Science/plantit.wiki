@@ -43,8 +43,7 @@
 - ~~uptime status [#204](https://github.com/Computational-Plant-Science/plantit/issues/204)~~
 - ~~Workflow config file parsing bugfix [#259](https://github.com/Computational-Plant-Science/plantit/issues/259)~~
 
-v0.0.34
-
+**v1.0.0**
 - ~~workflow usage plot fixes [#276](https://github.com/Computational-Plant-Science/plantit/issues/276)~~
 - ~~handle missing/deleted workflows [#274](https://github.com/Computational-Plant-Science/plantit/issues/274)~~
 - ~~allow workflows to specify a shell to wrap singularity entry point [#273](https://github.com/Computational-Plant-Science/plantit/issues/273)~~
@@ -53,13 +52,13 @@ v0.0.34
 - ~~timeseries in home view no longer depend on having loaded user profile info [#265](https://github.com/Computational-Plant-Science/plantit/issues/265)~~
 - ~~verify workflow input path is of kind specified in `plantit.yaml` [#271](https://github.com/Computational-Plant-Science/plantit/issues/271)~~
 - ~~don't require GitHub accounts for all users [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)~~
-- task orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)
-
-**v1.0.0**
-- walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
-- public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
+- ~~task orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)~~
+- ~~institutions tab on stats view [#287](https://github.com/Computational-Plant-Science/plantit/issues/287)~~
+- ~~public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)~~
 
 v1.1.0+
+- protected (token-authenticated) API [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
+- walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - dataset versioning [#280](https://github.com/Computational-Plant-Science/plantit/issues/280)
 - workflow versioning [#110](https://github.com/Computational-Plant-Science/plantit/issues/110)
 - Terrain Tickets & iRODS transfers [225](https://github.com/Computational-Plant-Science/plantit/issues/225)
