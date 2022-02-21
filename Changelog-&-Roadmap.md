@@ -43,7 +43,7 @@
 - ~~uptime status [#204](https://github.com/Computational-Plant-Science/plantit/issues/204)~~
 - ~~Workflow config file parsing bugfix [#259](https://github.com/Computational-Plant-Science/plantit/issues/259)~~
 
-**v1.0.0**
+**v0.1.0**
 - ~~workflow usage plot fixes [#276](https://github.com/Computational-Plant-Science/plantit/issues/276)~~
 - ~~handle missing/deleted workflows [#274](https://github.com/Computational-Plant-Science/plantit/issues/274)~~
 - ~~allow workflows to specify a shell to wrap singularity entry point [#273](https://github.com/Computational-Plant-Science/plantit/issues/273)~~
@@ -56,7 +56,7 @@
 - ~~institutions tab on stats view [#287](https://github.com/Computational-Plant-Science/plantit/issues/287)~~
 - ~~public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)~~
 
-v1.1.0+
+v0.1.1+
 - protected (token-authenticated) API [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - dataset versioning [#280](https://github.com/Computational-Plant-Science/plantit/issues/280)
