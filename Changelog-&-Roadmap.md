@@ -43,7 +43,7 @@
 - ~~uptime status [#204](https://github.com/Computational-Plant-Science/plantit/issues/204)~~
 - ~~Workflow config file parsing bugfix [#259](https://github.com/Computational-Plant-Science/plantit/issues/259)~~
 
-**v0.1.0**
+v0.1.0
 - ~~workflow usage plot fixes [#276](https://github.com/Computational-Plant-Science/plantit/issues/276)~~
 - ~~handle missing/deleted workflows [#274](https://github.com/Computational-Plant-Science/plantit/issues/274)~~
 - ~~allow workflows to specify a shell to wrap singularity entry point [#273](https://github.com/Computational-Plant-Science/plantit/issues/273)~~
@@ -55,7 +55,7 @@
 - ~~task orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)~~
 - ~~institutions tab on stats view [#287](https://github.com/Computational-Plant-Science/plantit/issues/287)~~
 
-v0.1.1
+**v0.1.1**
 - ~~task iterations (only workflows with no inputs, e.g. for Monte Carlo simulations) [#305](https://github.com/Computational-Plant-Science/plantit/issues/305)~~
 - ~~factor [PyCyAPI](https://github.com/Computational-Plant-Science/pycyapi) out as an independent Python library~~
 - ~~allow workflow developers to provide a contact email [#296](https://github.com/Computational-Plant-Science/plantit/issues/296)~~
