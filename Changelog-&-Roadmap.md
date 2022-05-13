@@ -54,15 +54,21 @@
 - ~~don't require GitHub accounts for all users [#269](https://github.com/Computational-Plant-Science/plantit/issues/269)~~
 - ~~task orchestration refactor [#257](https://github.com/Computational-Plant-Science/plantit/issues/257)~~
 - ~~institutions tab on stats view [#287](https://github.com/Computational-Plant-Science/plantit/issues/287)~~
+
+v0.1.1
+- ~~task iterations (only workflows with no inputs, e.g. for Monte Carlo simulations) [#305](https://github.com/Computational-Plant-Science/plantit/issues/305)~~
+- ~~factor [PyCyAPI](https://github.com/Computational-Plant-Science/pycyapi) out as an independent Python library~~
+- ~~allow workflow developers to provide a contact email [#296](https://github.com/Computational-Plant-Science/plantit/issues/296)~~
+- ~~bugfix: invalidate cached parameters for recent submissions when the workflow's definition changes [#295](https://github.com/Computational-Plant-Science/plantit/issues/295)~~
 - ~~public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)~~
 
-v0.1.1+
+v0.1.2+
 - protected (token-authenticated) API [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
 - walltime tracking and estimation [#205](https://github.com/Computational-Plant-Science/plantit/issues/205)
 - dataset versioning [#280](https://github.com/Computational-Plant-Science/plantit/issues/280)
 - workflow versioning [#110](https://github.com/Computational-Plant-Science/plantit/issues/110)
 - Terrain Tickets & iRODS transfers [225](https://github.com/Computational-Plant-Science/plantit/issues/225)
-- webhook-triggered workflows (with CyVerse Data Watch) [#252](https://github.com/Computational-Plant-Science/plantit/issues/252)
+- refactor triggered workflows to use CyVerse Data Watch [#252](https://github.com/Computational-Plant-Science/plantit/issues/252)
 - clusterside datasets [#246](https://github.com/Computational-Plant-Science/plantit/issues/246)
 - configurable read/write permissions for dataset sharing [#47](https://github.com/Computational-Plant-Science/plantit/issues/47)
 - real-time UI updates for data transfers [#188](https://github.com/Computational-Plant-Science/plantit/issues/188)
