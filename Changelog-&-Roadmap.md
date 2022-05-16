@@ -61,6 +61,7 @@ v0.1.0
 - ~~allow workflow developers to provide a contact email [#296](https://github.com/Computational-Plant-Science/plantit/issues/296)~~
 - ~~bugfix: invalidate cached parameters for recent submissions when the workflow's definition changes [#295](https://github.com/Computational-Plant-Science/plantit/issues/295)~~
 - ~~public API with Swagger docs [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)~~
+- ~~DIRT dataset migration [#301](https://github.com/Computational-Plant-Science/plantit/issues/301)~~
 
 v0.1.2+
 - protected (token-authenticated) API [#256](https://github.com/Computational-Plant-Science/plantit/issues/256)
